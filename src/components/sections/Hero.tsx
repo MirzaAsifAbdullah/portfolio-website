@@ -7,9 +7,8 @@ import { cn } from "@/lib/utils";
 const PORTRAIT_SRC = "/images%20and%20cv/potrait.png";
 const BANNER_SRC = "/images%20and%20cv/bg.jpeg";
 
-// Replace these placeholders with your actual profile URLs.
-const GITHUB_URL = "https://github.com/your-username";
-const LINKEDIN_URL = "https://www.linkedin.com/in/your-username";
+const GITHUB_URL = "https://github.com/MirzaAsifAbdullah";
+const LINKEDIN_URL = "https://www.linkedin.com/in/mirza-md-abdullah";
 
 const socialLinks = [
   {
