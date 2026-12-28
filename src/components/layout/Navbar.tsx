@@ -19,7 +19,8 @@ import { cn } from "@/lib/utils";
 export const NAV_LINKS = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
-  { label: "Skills", href: "#services" },
+  { label: "What I Do", href: "#services" },
+  { label: "Skills", href: "#skills" },
   { label: "Work", href: "#work" },
 ] as const;
 

@@ -1,4 +1,4 @@
-import { Mail, Send } from "lucide-react";
+import { ExternalLink, Mail, Send } from "lucide-react";
 import { FaLinkedinIn } from "react-icons/fa6";
 import { SiGithub } from "react-icons/si";
 
@@ -37,80 +37,109 @@ export function Contact({ className }: { className?: string }) {
         <div className="absolute bottom-16 left-[10%] size-52 rounded-full border border-emerald-100/70" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* Section heading */}
-        <div className="mx-auto max-w-2xl animate-in fade-in text-center fill-mode-both duration-700 slide-in-from-bottom-3 motion-reduce:animate-none">
-          <p>
-            <span className="inline-flex items-center gap-2.5 text-sm font-medium tracking-wide text-zinc-500">
-              <span aria-hidden="true" className="h-px w-7 bg-blue-600" />
-              CONTACT
-            </span>
-          </p>
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div className="animate-in fade-in fill-mode-both duration-700 slide-in-from-bottom-4 motion-reduce:animate-none">
+          <div className="grid overflow-hidden rounded-3xl border border-zinc-200/80 bg-white/90 shadow-[0_24px_60px_-32px_rgba(24,24,27,0.28)] backdrop-blur-sm lg:grid-cols-[1.08fr_0.92fr]">
+            {/* Left: project invitation */}
+            <div className="p-7 sm:p-9 lg:p-10">
+              <p>
+                <span className="inline-flex items-center gap-2.5 text-sm font-medium tracking-wide text-zinc-500">
+                  <span aria-hidden="true" className="h-px w-7 bg-blue-600" />
+                  CONTACT
+                </span>
+              </p>
 
-          <h2 className="mt-4 text-balance text-3xl font-semibold tracking-tight text-zinc-950 sm:text-4xl lg:text-[2.75rem] lg:leading-[1.1]">
-            Let&apos;s Work Together
-          </h2>
+              <h2 className="mt-4 text-balance text-3xl font-semibold tracking-tight text-zinc-950 sm:text-4xl lg:text-[2.5rem] lg:leading-[1.12]">
+                Have a Project in Mind?
+              </h2>
 
-          <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-zinc-600 sm:text-[1.0625rem] sm:leading-8">
-            Have a project in mind, a role to fill, or just want to connect?
-            I&apos;d love to hear from you — send me an email and let&apos;s
-            start a conversation.
-          </p>
-        </div>
+              <p className="mt-5 max-w-xl text-base leading-relaxed text-zinc-600 sm:text-[1.0625rem] sm:leading-8">
+                Looking for a modern website, personal portfolio, business
+                website, or a custom web application? I&apos;d love to hear
+                about your ideas and help bring them to life. Let&apos;s
+                discuss your project!
+              </p>
 
-        {/* Contact card */}
-        <div className="mx-auto mt-12 max-w-2xl animate-in fade-in fill-mode-both duration-700 animation-delay-150 slide-in-from-bottom-3 motion-reduce:animate-none sm:mt-14">
-          <div className="rounded-3xl border border-zinc-200/80 bg-white/90 p-6 text-center shadow-sm backdrop-blur-sm sm:p-8">
-            <div className="mx-auto flex size-12 items-center justify-center rounded-2xl border border-blue-100 bg-blue-50 text-blue-600">
-              <Mail aria-hidden="true" className="size-5" />
+              <div className="mt-8 border-t border-zinc-200/80 pt-6">
+                <h3 className="text-base font-semibold tracking-tight text-zinc-950 sm:text-lg">
+                  Let&apos;s Work Together
+                </h3>
+                <p className="mt-1 text-sm leading-relaxed text-zinc-600">
+                  Connect with me on GitHub or LinkedIn, or reach out directly
+                  by email.
+                </p>
+
+                <div className="mt-4 flex flex-wrap items-center gap-2.5">
+                  {socialLinks.map((social) => (
+                    <a
+                      key={social.label}
+                      href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${social.label} profile`}
+                      className="inline-flex h-9 items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-xs font-medium text-zinc-700 transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-900 hover:bg-zinc-900 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900/20 focus-visible:ring-offset-2 motion-reduce:transition-none motion-reduce:hover:translate-y-0 sm:text-sm"
+                    >
+                      {social.icon}
+                      {social.label}
+                    </a>
+                  ))}
+                </div>
+              </div>
             </div>
 
-            <p className="mt-4 text-xs font-medium uppercase tracking-[0.18em] text-zinc-400">
-              Email
-            </p>
-            <a
-              href={EMAIL_HREF}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-1 inline-block break-all text-base font-medium text-zinc-900 underline-offset-4 transition-colors duration-200 hover:text-blue-600 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900/20 focus-visible:ring-offset-4 sm:text-lg"
-            >
-              {EMAIL}
-            </a>
-
-            <div className="mt-6">
-              <Button
-                render={
-                  <a
-                    href={EMAIL_HREF}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  />
-                }
-                nativeButton={false}
-                className="group inline-flex h-11 items-center justify-center gap-2 rounded-full bg-zinc-900 px-6 text-sm font-medium text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-zinc-800 hover:shadow-md focus-visible:ring-2 focus-visible:ring-zinc-900/30 focus-visible:ring-offset-2"
+            {/* Right: direct email action */}
+            <div className="relative isolate flex flex-col justify-between overflow-hidden bg-zinc-950 p-7 text-white sm:p-9 lg:p-10">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 -z-10"
               >
-                Send Me an Email
-                <Send
-                  aria-hidden="true"
-                  className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                />
-              </Button>
-            </div>
+                <div className="absolute -right-16 -top-16 size-56 rounded-full bg-sky-500/20 blur-3xl" />
+                <div className="absolute -bottom-20 -left-16 size-56 rounded-full bg-emerald-400/15 blur-3xl" />
+                <div className="absolute right-8 top-8 size-24 rounded-full border border-white/10" />
+              </div>
 
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-2 border-t border-zinc-200/80 pt-6">
-              {socialLinks.map((social) => (
+              <div>
+                <span className="flex size-12 items-center justify-center rounded-2xl border border-white/10 bg-white/10 text-sky-300 backdrop-blur-sm">
+                  <Mail aria-hidden="true" className="size-5" />
+                </span>
+
+                <p className="mt-6 text-xs font-medium uppercase tracking-[0.18em] text-zinc-400">
+                  Email Me
+                </p>
                 <a
-                  key={social.label}
-                  href={social.href}
+                  href={EMAIL_HREF}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`${social.label} profile`}
-                  className="inline-flex h-9 items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 text-xs font-medium text-zinc-700 transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-900 hover:bg-zinc-900 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900/20 focus-visible:ring-offset-2 sm:text-sm"
+                  className="mt-2 inline-block break-all text-lg font-medium text-white underline-offset-4 transition-colors duration-200 hover:text-sky-300 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300/60 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950 sm:text-xl"
                 >
-                  {social.icon}
-                  {social.label}
+                  {EMAIL}
                 </a>
-              ))}
+              </div>
+
+              <div className="mt-8">
+                <Button
+                  render={
+                    <a
+                      href={EMAIL_HREF}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    />
+                  }
+                  nativeButton={false}
+                  className="group inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-white px-6 text-sm font-semibold text-zinc-950 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-sky-50 hover:shadow-lg focus-visible:ring-2 focus-visible:ring-white/60 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950 motion-reduce:transition-none motion-reduce:hover:translate-y-0 sm:w-auto"
+                >
+                  Hire Me / Get in Touch
+                  <Send
+                    aria-hidden="true"
+                    className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0 motion-reduce:group-hover:translate-y-0"
+                  />
+                </Button>
+
+                <p className="mt-3 flex items-center gap-1.5 text-xs text-zinc-400">
+                  <ExternalLink aria-hidden="true" className="size-3.5" />
+                  Opens Gmail compose in a new tab
+                </p>
+              </div>
             </div>
           </div>
         </div>

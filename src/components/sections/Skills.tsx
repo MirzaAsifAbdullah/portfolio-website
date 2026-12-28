@@ -153,7 +153,7 @@ export function Skills({ className }: { className?: string }) {
   return (
     <section
       ref={sectionRef}
-      id="services"
+      id="skills"
       aria-label="My skills"
       className={cn(
         "relative isolate overflow-hidden border-b border-zinc-200/70 bg-white py-20 sm:py-24 lg:py-28",
