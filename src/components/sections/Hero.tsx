@@ -102,9 +102,14 @@ export function Hero({ className }: { className?: string }) {
             </Button>
 
             <Button
-              type="button"
+              render={
+                <a
+                  href="/images%20and%20cv/MirzaCV.pdf"
+                  download="Mirza-Md-Abdullah-CV.pdf"
+                />
+              }
+              nativeButton={false}
               variant="outline"
-              title="CV download coming soon"
               className="group inline-flex h-11 items-center justify-center gap-2 rounded-full border-zinc-200 bg-white px-6 text-sm font-medium text-zinc-800 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-300 hover:bg-zinc-50 hover:text-zinc-950 hover:shadow-md focus-visible:ring-2 focus-visible:ring-zinc-900/20 focus-visible:ring-offset-2"
             >
               <Download
