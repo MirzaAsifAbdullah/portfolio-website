@@ -4,7 +4,7 @@ import { ArrowRight, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
-const PORTRAIT_SRC = "/images%20and%20cv/potrait.png";
+const PORTRAIT_SRC = "/images%20and%20cv/potrait2.png";
 const BANNER_SRC = "/images%20and%20cv/bg.jpeg";
 
 const GITHUB_URL = "https://github.com/MirzaAsifAbdullah";
@@ -141,7 +141,7 @@ export function Hero({ className }: { className?: string }) {
         </div>
 
         {/* Right: portrait integrated into the background */}
-        <div className="relative mx-auto flex w-full max-w-[320px] animate-in fade-in slide-in-from-bottom-4 items-end justify-center duration-700 fill-mode-both animation-delay-200 motion-reduce:animate-none sm:max-w-[380px] lg:max-w-[430px] xl:max-w-[450px]">
+        <div className="relative mx-auto flex w-full max-w-[350px] animate-in fade-in slide-in-from-bottom-4 items-end justify-center duration-700 fill-mode-both animation-delay-200 motion-reduce:animate-none sm:max-w-[400px] lg:max-w-[470px] xl:max-w-[500px]">
           <div
             aria-hidden="true"
             className="absolute inset-x-0 bottom-8 top-8 -z-10 rounded-full bg-white/40 blur-3xl"
@@ -154,7 +154,7 @@ export function Hero({ className }: { className?: string }) {
             src={PORTRAIT_SRC}
             alt="Portrait of Mirza Md. Abdullah"
             width={1086}
-            height={1448}
+            height={1248}
             priority
             sizes="(min-width: 1024px) 430px, (min-width: 640px) 380px, 90vw"
             className="h-auto w-full object-contain drop-shadow-[0_24px_38px_rgba(24,24,27,0.18)]"
